@@ -40,7 +40,7 @@ Additionally, in Italy, I think it's important to give visibility to what's happ
 
 &nbsp;
 
-And so, [my little side project](/trw) was born.
+And so, [my little side project](/stuff/20230330_techreadingsoftheweek/) was born.
 
 So far, I'm having a blast! The pressure to hunt down exciting articles, reports, and whatnot every week is a great motivator to keep learning and delve into different topics.
 

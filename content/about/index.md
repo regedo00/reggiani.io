@@ -18,12 +18,12 @@ I'm currently serving as Chief Strategy Officer at [Weltix](https://www.weltix.t
 
 &nbsp;
 
-I also serve as SPV Manager for [Spazio2023](https://spazio2023.space/) and [Cosmos2025](https://cosmos2025.space/), two Special Purpose Vehicles established to invest approximately €10 million through primary and secondary transactions in [D-Orbit S.p.A.](https://www.dorbit.space/), an Italian pioneer in space logistics and orbital transportation.
+I also serve as SPV Manager for [Spazio2023](https://spazio2023.space/) and [Cosmos2025](https://cosmos2025.space/), two Special Purpose Vehicles established to invest approximately €10 million through primary and secondary transactions in [D-Orbit S.p.A.](https://dorbit.space/), an Italian pioneer in space logistics and orbital transportation.
 
 &nbsp;
 
 Previously, I was Head of Growth and a shareholder at [BacktoWork](https://it.wikipedia.org/wiki/BacktoWork), a platform helping Italian startups raise capital from retail and HNWI investors through syndicates and community rounds. I joined as one of the first employees and had the chance to contribute to the company’s growth through milestones such as a management buyout from [Gruppo 24 Ore](https://it.wikipedia.org/wiki/Gruppo_24_ORE), the acquisition of another startup, a €4M Series A round from [Intesa Sanpaolo](https://group.intesasanpaolo.com/en/newsroom/press-releases/2019/06/CNT-05-000000053513A)'s CVC, and later the acquisition of a majority stake by Intesa itself.  
-From 2018 to 2023, we supported companies including [WeRoad](https://www.weroad.travel/), [e-Novia](https://e-novia.it/en/), [Xnext](https://www.x-next.com/), [Contents.com](https://www.contents.com/), [Weart](https://weart.it/), [Davinci](https://davincisalute.com/), and many others, raising more than €80M in total.
+From 2018 to 2023, we supported companies including [WeRoad](https://www.weroad.travel/), [e-Novia](https://e-novia.it/en/), [Contents.com](https://www.contents.com/), [Weart](https://weart.it/), [Davinci](https://davincisalute.com/), and many others, raising more than €80M in total.
 
 &nbsp;
 

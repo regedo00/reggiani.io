@@ -14,7 +14,7 @@ A couple of weeks ago, I embarked on a journey to create my own dashboard using 
 
 &nbsp;
 
-My main goal was to access past data and track my training progress over time. And to my surprise, I discovered that 2022 was the year I trained the most since I stopped competing in [short track](/blog/20211201_short_track/) for the Italian national team. 
+My main goal was to access past data and track my training progress over time. And to my surprise, I discovered that 2022 was the year I trained the most since I stopped competing in [short track](/blogs/20211201_short_track/) for the Italian national team. 
 
 &nbsp;
 

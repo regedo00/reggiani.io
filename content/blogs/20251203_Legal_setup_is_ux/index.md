@@ -13,7 +13,7 @@ exclude: true
 
 &nbsp;
 
-Yesterday, I was listening to an [old interview](/https://open.spotify.com/episode/0cDyoIou824vpwgoLYgIZX?si=M4ZAUShWQhCasJuSBDL3cA) with **Palmer Luckey** where he shared a fascinating detail: in the early days of Anduril, the **ratio of lawyers to engineers** was actually skewed towards the legal team.
+Yesterday, I was listening to an [old interview](https://open.spotify.com/episode/0cDyoIou824vpwgoLYgIZX?si=M4ZAUShWQhCasJuSBDL3cA) with **Palmer Luckey** where he shared a fascinating detail: in the early days of Anduril, the **ratio of lawyers to engineers** was actually skewed towards the legal team.
 
 &nbsp;
 
