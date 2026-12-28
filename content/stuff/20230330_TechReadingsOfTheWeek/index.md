@@ -82,4 +82,4 @@ exclude: true
 - *mar 25 - 2023* - [Issue #4](https://www.linkedin.com/pulse/tech-readings-week-4-edoardo-reggiani/)
 - *mar 18 - 2023* - [Issue #3](https://www.linkedin.com/pulse/tech-readings-week-3-edoardo-reggiani)
 - *mar 11 - 2023* - [Issue #2](https://www.linkedin.com/pulse/tech-readings-week-2-edoardo-reggiani)
-- *mar 04 - 2023* - [Issue #1](https://www.linkedin.com/post/edit/7037442341019762688/)
+- *mar 04 - 2023* - [Issue #1](https://www.linkedin.com/pulse/tech-readings-week-1-edoardo-reggiani)
